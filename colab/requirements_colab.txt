@@ -1,0 +1,20 @@
+# StockVision AI — Colab Requirements
+# Install in Colab with: pip install -r requirements_colab.txt
+#
+# Colab already ships numpy, pandas, matplotlib, scipy.
+# Only packages Colab does NOT pre-install are listed here.
+
+yfinance>=0.2.40
+statsmodels>=0.14.0
+xgboost>=2.0.0
+scikit-learn>=1.4.0
+shap>=0.45.0
+reportlab>=4.0.0
+python-dotenv>=1.0.0
+
+# TensorFlow — Colab ships TF 2.x; uncomment only if default is too old
+# tensorflow>=2.15.0
+
+# Optional sentiment / NLP models
+# transformers>=4.40.0
+# torch>=2.2.0

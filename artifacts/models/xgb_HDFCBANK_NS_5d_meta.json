@@ -1,0 +1,59 @@
+{
+  "model_name": "XGBoost",
+  "ticker": "HDFCBANK.NS",
+  "horizon": 5,
+  "target_col": "target_price_5d",
+  "train_start_date": "2017-09-04",
+  "train_end_date": "2023-11-06",
+  "feature_names": [
+    "return_1d",
+    "return_2d",
+    "return_5d",
+    "return_10d",
+    "return_20d",
+    "return_lag_1",
+    "return_lag_2",
+    "return_lag_5",
+    "return_lag_10",
+    "return_lag_20",
+    "rolling_std_5",
+    "rolling_std_20",
+    "SMA_20",
+    "SMA_50",
+    "SMA_200",
+    "EMA_12",
+    "EMA_20",
+    "EMA_26",
+    "EMA_50",
+    "RSI_14",
+    "MACD_line",
+    "MACD_signal",
+    "MACD_hist",
+    "BB_upper_20",
+    "BB_middle_20",
+    "BB_lower_20",
+    "BB_bandwidth_20",
+    "ATR_14",
+    "volume_change",
+    "volume_SMA_20",
+    "volume_std_20",
+    "benchmark_nifty_return",
+    "benchmark_sensex_return",
+    "benchmark_vix_change"
+  ],
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": 5,
+    "learning_rate": 0.05,
+    "random_state": 42
+  },
+  "training_timestamp": "2026-11-17T23:50:46.014047+00:00",
+  "software_versions": {
+    "xgboost": "3.4.1"
+  },
+  "artifact_path": "artifacts/models/xgb_HDFCBANK_NS_5d.joblib",
+  "scaler_path": "artifacts/scalers/scaler_xgb_HDFCBANK_NS_5d.joblib",
+  "train_metrics": {
+    "in_sample_mae": 5.81337529690186
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "symbol": "RELIANCE.NS",
+    "status": "SUCCESS",
+    "provider": "yfinance (Yahoo Finance - Unofficial)",
+    "retrieval_timestamp": "2026-11-17T23:38:44.226979+00:00",
+    "row_count": 2471,
+    "start_date": "2016-11-16",
+    "end_date": "2026-11-15",
+    "raw_path": "data/raw/RELIANCE_NS_raw.csv",
+    "processed_path": "data/processed/RELIANCE_NS_processed.csv",
+    "error_message": null,
+    "validation_issues": [
+      "Dropped 1 trailing incomplete intraday observation(s) with missing OHLC."
+    ]
+  },
+  {
+    "symbol": "TCS.NS",
+    "status": "SUCCESS",
+    "provider": "yfinance (Yahoo Finance - Unofficial)",
+    "retrieval_timestamp": "2026-11-17T23:38:44.865509+00:00",
+    "row_count": 2471,
+    "start_date": "2016-11-16",
+    "end_date": "2026-11-15",
+    "raw_path": "data/raw/TCS_NS_raw.csv",
+    "processed_path": "data/processed/TCS_NS_processed.csv",
+    "error_message": null,
+    "validation_issues": [
+      "Dropped 1 trailing incomplete intraday observation(s) with missing OHLC."
+    ]
+  },
+  {
+    "symbol": "INFY.NS",
+    "status": "SUCCESS",
+    "provider": "yfinance (Yahoo Finance - Unofficial)",
+    "retrieval_timestamp": "2026-11-17T23:38:45.128807+00:00",
+    "row_count": 2471,
+    "start_date": "2016-11-16",
+    "end_date": "2026-11-15",
+    "raw_path": "data/raw/INFY_NS_raw.csv",
+    "processed_path": "data/processed/INFY_NS_processed.csv",
+    "error_message": null,
+    "validation_issues": [
+      "Dropped 1 trailing incomplete intraday observation(s) with missing OHLC."
+    ]
+  },
+  {
+    "symbol": "HDFCBANK.NS",
+    "status": "SUCCESS",
+    "provider": "yfinance (Yahoo Finance - Unofficial)",
+    "retrieval_timestamp": "2026-11-17T23:38:45.409642+00:00",
+    "row_count": 2471,
+    "start_date": "2016-11-16",
+    "end_date": "2026-11-15",
+    "raw_path": "data/raw/HDFCBANK_NS_raw.csv",
+    "processed_path": "data/processed/HDFCBANK_NS_processed.csv",
+    "error_message": null,
+    "validation_issues": [
+      "Dropped 1 trailing incomplete intraday observation(s) with missing OHLC."
+    ]
+  },
+  {
+    "symbol": "TATAMOTORS.NS",
+    "status": "SUCCESS",
+    "provider": "yfinance (Yahoo Finance via TMPV.NS corporate action alias)",
+    "retrieval_timestamp": "2026-11-17T23:38:45.729078+00:00",
+    "row_count": 2473,
+    "start_date": "2016-11-20",
+    "end_date": "2026-11-19",
+    "raw_path": "data/raw/TATAMOTORS_NS_raw.csv",
+    "processed_path": "data/processed/TATAMOTORS_NS_processed.csv",
+    "error_message": null,
+    "validation_issues": [
+      "Mapped to TMPV.NS (Tata Motors Passenger Vehicles Limited, post-demerger continuous series)."
+    ]
+  },
+  {
+    "symbol": "^NSEI",
+    "status": "SUCCESS",
+    "provider": "yfinance (Yahoo Finance - Unofficial)",
+    "retrieval_timestamp": "2026-11-17T23:38:46.908163+00:00",
+    "row_count": 2466,
+    "start_date": "2016-11-16",
+    "end_date": "2026-11-15",
+    "raw_path": "data/raw/INDEX_NSEI_raw.csv",
+    "processed_path": "data/processed/INDEX_NSEI_processed.csv",
+    "error_message": null,
+    "validation_issues": [
+      "Dropped 1 trailing incomplete intraday observation(s) with missing OHLC."
+    ]
+  },
+  {
+    "symbol": "^BSESN",
+    "status": "SUCCESS",
+    "provider": "yfinance (Yahoo Finance - Unofficial)",
+    "retrieval_timestamp": "2026-11-17T23:38:47.142333+00:00",
+    "row_count": 2463,
+    "start_date": "2016-11-16",
+    "end_date": "2026-11-15",
+    "raw_path": "data/raw/INDEX_BSESN_raw.csv",
+    "processed_path": "data/processed/INDEX_BSESN_processed.csv",
+    "error_message": null,
+    "validation_issues": [
+      "Dropped 1 trailing incomplete intraday observation(s) with missing OHLC."
+    ]
+  },
+  {
+    "symbol": "^INDIAVIX",
+    "status": "SUCCESS",
+    "provider": "yfinance (Yahoo Finance - Unofficial)",
+    "retrieval_timestamp": "2026-11-17T23:38:47.333026+00:00",
+    "row_count": 2451,
+    "start_date": "2016-11-16",
+    "end_date": "2026-11-15",
+    "raw_path": "data/raw/INDEX_INDIAVIX_raw.csv",
+    "processed_path": "data/processed/INDEX_INDIAVIX_processed.csv",
+    "error_message": null,
+    "validation_issues": [
+      "Dropped 1 trailing incomplete intraday observation(s) with missing OHLC."
+    ]
+  }
+]

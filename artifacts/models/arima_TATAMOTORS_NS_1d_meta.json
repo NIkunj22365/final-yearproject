@@ -1,0 +1,28 @@
+{
+  "model_name": "ARIMA",
+  "ticker": "TATAMOTORS.NS",
+  "horizon": 1,
+  "target_col": "target_price_1d",
+  "train_start_date": "2016-11-20",
+  "train_end_date": "2023-11-15",
+  "feature_names": [
+    "Adj_Close_univariate"
+  ],
+  "hyperparameters": {
+    "order": [
+      2,
+      1,
+      1
+    ],
+    "aic": 12012.68656688492
+  },
+  "training_timestamp": "2026-11-27T20:40:06.487760+00:00",
+  "software_versions": {
+    "statsmodels": "0.15.0"
+  },
+  "artifact_path": "artifacts/models/arima_TATAMOTORS_NS_1d.joblib",
+  "scaler_path": null,
+  "train_metrics": {
+    "in_sample_mae": 5.579414129533848
+  }
+}

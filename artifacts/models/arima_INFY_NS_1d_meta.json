@@ -1,0 +1,28 @@
+{
+  "model_name": "ARIMA",
+  "ticker": "INFY.NS",
+  "horizon": 1,
+  "target_col": "target_price_1d",
+  "train_start_date": "2016-11-16",
+  "train_end_date": "2023-11-09",
+  "feature_names": [
+    "Adj_Close_univariate"
+  ],
+  "hyperparameters": {
+    "order": [
+      1,
+      1,
+      1
+    ],
+    "aic": 14301.244942999943
+  },
+  "training_timestamp": "2026-11-17T23:50:41.529728+00:00",
+  "software_versions": {
+    "statsmodels": "0.15.0"
+  },
+  "artifact_path": "artifacts/models/arima_INFY_NS_1d.joblib",
+  "scaler_path": null,
+  "train_metrics": {
+    "in_sample_mae": 10.27107165282462
+  }
+}

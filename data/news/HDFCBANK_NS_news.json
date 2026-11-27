@@ -1,0 +1,23 @@
+{
+  "ticker": "HDFCBANK.NS",
+  "article_count": 1,
+  "articles": [
+    {
+      "headline": "HDFC Bank expands digital banking network",
+      "publisher": "Reuters",
+      "url": "https://example.com/hdfc",
+      "published_at": "2026-03-25T12:00:00Z",
+      "retrieval_timestamp": "2026-03-25T12:05:00Z",
+      "ticker": "HDFCBANK.NS",
+      "entity_name": "HDFC Bank",
+      "sentiment_label": "positive",
+      "sentiment_scores": {
+        "positive": 0.65,
+        "negative": 0.1,
+        "neutral": 0.25
+      },
+      "sentiment_model": "Loughran-McDonald:2011",
+      "article_hash": "1f5f8682c125a6cb6298c0862a952a3a7917cd5db4236b3bf644e30da4bf1f87"
+    }
+  ]
+}

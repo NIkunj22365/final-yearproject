@@ -1,0 +1,28 @@
+{
+  "model_name": "ARIMA",
+  "ticker": "HDFCBANK.NS",
+  "horizon": 5,
+  "target_col": "target_price_5d",
+  "train_start_date": "2016-11-16",
+  "train_end_date": "2023-11-06",
+  "feature_names": [
+    "Adj_Close_univariate"
+  ],
+  "hyperparameters": {
+    "order": [
+      2,
+      1,
+      1
+    ],
+    "aic": 12330.209695696554
+  },
+  "training_timestamp": "2026-11-17T23:50:45.666018+00:00",
+  "software_versions": {
+    "statsmodels": "0.15.0"
+  },
+  "artifact_path": "artifacts/models/arima_HDFCBANK_NS_5d.joblib",
+  "scaler_path": null,
+  "train_metrics": {
+    "in_sample_mae": 5.953960611469659
+  }
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "name": "log_return",
+    "category": "Returns",
+    "description": "Daily logarithmic return of adjusted close price.",
+    "formula": "ln(Adj_Close_t / Adj_Close_{t-1})",
+    "warmup_period": 1,
+    "leakage_safeguard": "Uses current and previous day adjusted close only."
+  },
+  {
+    "name": "return_1d",
+    "category": "Returns",
+    "description": "1-day simple return.",
+    "formula": "(Adj_Close_t - Adj_Close_{t-1}) / Adj_Close_{t-1}",
+    "warmup_period": 1,
+    "leakage_safeguard": "Backward-looking 1-step return."
+  },
+  {
+    "name": "return_2d",
+    "category": "Returns",
+    "description": "2-day cumulative historical return.",
+    "formula": "(Adj_Close_t - Adj_Close_{t-2}) / Adj_Close_{t-2}",
+    "warmup_period": 2,
+    "leakage_safeguard": "Backward-looking 2-step return."
+  },
+  {
+    "name": "return_5d",
+    "category": "Returns",
+    "description": "5-day cumulative historical return (1 trading week).",
+    "formula": "(Adj_Close_t - Adj_Close_{t-5}) / Adj_Close_{t-5}",
+    "warmup_period": 5,
+    "leakage_safeguard": "Backward-looking 5-step return."
+  },
+  {
+    "name": "return_10d",
+    "category": "Returns",
+    "description": "10-day cumulative historical return (2 trading weeks).",
+    "formula": "(Adj_Close_t - Adj_Close_{t-10}) / Adj_Close_{t-10}",
+    "warmup_period": 10,
+    "leakage_safeguard": "Backward-looking 10-step return."
+  },
+  {
+    "name": "return_20d",
+    "category": "Returns",
+    "description": "20-day cumulative historical return (approx. 1 trading month).",
+    "formula": "(Adj_Close_t - Adj_Close_{t-20}) / Adj_Close_{t-20}",
+    "warmup_period": 20,
+    "leakage_safeguard": "Backward-looking 20-step return."
+  },
+  {
+    "name": "return_lag_1",
+    "category": "Lags",
+    "description": "1-day return lagged by 1 session (observed at t-1).",
+    "formula": "return_1d_{t-1}",
+    "warmup_period": 2,
+    "leakage_safeguard": "Strictly past return value."
+  },
+  {
+    "name": "return_lag_2",
+    "category": "Lags",
+    "description": "1-day return lagged by 2 sessions (observed at t-2).",
+    "formula": "return_1d_{t-2}",
+    "warmup_period": 3,
+    "leakage_safeguard": "Strictly past return value."
+  },
+  {
+    "name": "return_lag_5",
+    "category": "Lags",
+    "description": "1-day return lagged by 5 sessions.",
+    "formula": "return_1d_{t-5}",
+    "warmup_period": 6,
+    "leakage_safeguard": "Strictly past return value."
+  },
+  {
+    "name": "return_lag_10",
+    "category": "Lags",
+    "description": "1-day return lagged by 10 sessions.",
+    "formula": "return_1d_{t-10}",
+    "warmup_period": 11,
+    "leakage_safeguard": "Strictly past return value."
+  },
+  {
+    "name": "return_lag_20",
+    "category": "Lags",
+    "description": "1-day return lagged by 20 sessions.",
+    "formula": "return_1d_{t-20}",
+    "warmup_period": 21,
+    "leakage_safeguard": "Strictly past return value."
+  },
+  {
+    "name": "rolling_std_5",
+    "category": "Volatility",
+    "description": "5-day rolling standard deviation of daily returns.",
+    "formula": "std(return_1d, window=5, center=False)",
+    "warmup_period": 5,
+    "leakage_safeguard": "Uncentered historical rolling window."
+  },
+  {
+    "name": "rolling_std_20",
+    "category": "Volatility",
+    "description": "20-day rolling standard deviation of daily returns.",
+    "formula": "std(return_1d, window=20, center=False)",
+    "warmup_period": 20,
+    "leakage_safeguard": "Uncentered historical rolling window."
+  },
+  {
+    "name": "SMA_20",
+    "category": "Trend",
+    "description": "20-day Simple Moving Average.",
+    "formula": "mean(Adj_Close, window=20, center=False)",
+    "warmup_period": 20,
+    "leakage_safeguard": "Uncentered backward rolling mean."
+  },
+  {
+    "name": "SMA_50",
+    "category": "Trend",
+    "description": "50-day Simple Moving Average (intermediate trend).",
+    "formula": "mean(Adj_Close, window=50, center=False)",
+    "warmup_period": 50,
+    "leakage_safeguard": "Uncentered backward rolling mean."
+  },
+  {
+    "name": "SMA_200",
+    "category": "Trend",
+    "description": "200-day Simple Moving Average (long-term macro trend).",
+    "formula": "mean(Adj_Close, window=200, center=False)",
+    "warmup_period": 200,
+    "leakage_safeguard": "Uncentered backward rolling mean."
+  },
+  {
+    "name": "EMA_12",
+    "category": "Trend",
+    "description": "12-day Exponential Moving Average (fast MACD component).",
+    "formula": "EMA(Adj_Close, span=12)",
+    "warmup_period": 12,
+    "leakage_safeguard": "Recursive filter based strictly on t <= current."
+  },
+  {
+    "name": "EMA_20",
+    "category": "Trend",
+    "description": "20-day Exponential Moving Average.",
+    "formula": "EMA(Adj_Close, span=20)",
+    "warmup_period": 20,
+    "leakage_safeguard": "Recursive filter based strictly on t <= current."
+  },
+  {
+    "name": "EMA_26",
+    "category": "Trend",
+    "description": "26-day Exponential Moving Average (slow MACD component).",
+    "formula": "EMA(Adj_Close, span=26)",
+    "warmup_period": 26,
+    "leakage_safeguard": "Recursive filter based strictly on t <= current."
+  },
+  {
+    "name": "EMA_50",
+    "category": "Trend",
+    "description": "50-day Exponential Moving Average.",
+    "formula": "EMA(Adj_Close, span=50)",
+    "warmup_period": 50,
+    "leakage_safeguard": "Recursive filter based strictly on t <= current."
+  },
+  {
+    "name": "RSI_14",
+    "category": "Momentum",
+    "description": "14-day Relative Strength Index (Wilder's smoothing).",
+    "formula": "100 - (100 / (1 + AvgGain_14 / AvgLoss_14))",
+    "warmup_period": 14,
+    "leakage_safeguard": "Calculated recursively on past price differences."
+  },
+  {
+    "name": "MACD_line",
+    "category": "Momentum",
+    "description": "Moving Average Convergence Divergence line.",
+    "formula": "EMA_12 - EMA_26",
+    "warmup_period": 26,
+    "leakage_safeguard": "Difference between fast and slow historical EMAs."
+  },
+  {
+    "name": "MACD_signal",
+    "category": "Momentum",
+    "description": "MACD Signal line (9-day EMA of MACD line).",
+    "formula": "EMA(MACD_line, span=9)",
+    "warmup_period": 34,
+    "leakage_safeguard": "Exponential smoothing on historical MACD line."
+  },
+  {
+    "name": "MACD_hist",
+    "category": "Momentum",
+    "description": "MACD Histogram (oscillator).",
+    "formula": "MACD_line - MACD_signal",
+    "warmup_period": 34,
+    "leakage_safeguard": "Current difference between MACD line and signal."
+  },
+  {
+    "name": "BB_upper_20",
+    "category": "Volatility",
+    "description": "Bollinger Upper Band (2 standard deviations above SMA 20).",
+    "formula": "SMA_20 + 2 * std_20",
+    "warmup_period": 20,
+    "leakage_safeguard": "Strictly uncentered historical distribution."
+  },
+  {
+    "name": "BB_middle_20",
+    "category": "Volatility",
+    "description": "Bollinger Middle Band (SMA 20).",
+    "formula": "SMA_20",
+    "warmup_period": 20,
+    "leakage_safeguard": "Equal to SMA_20."
+  },
+  {
+    "name": "BB_lower_20",
+    "category": "Volatility",
+    "description": "Bollinger Lower Band (2 standard deviations below SMA 20).",
+    "formula": "SMA_20 - 2 * std_20",
+    "warmup_period": 20,
+    "leakage_safeguard": "Strictly uncentered historical distribution."
+  },
+  {
+    "name": "BB_bandwidth_20",
+    "category": "Volatility",
+    "description": "Bollinger Bandwidth percentage spread.",
+    "formula": "(BB_upper_20 - BB_lower_20) / BB_middle_20",
+    "warmup_period": 20,
+    "leakage_safeguard": "Relative width of volatility envelope."
+  },
+  {
+    "name": "ATR_14",
+    "category": "Volatility",
+    "description": "14-day Average True Range.",
+    "formula": "mean(max(H-L, |H-C_{t-1}|, |L-C_{t-1}|), window=14)",
+    "warmup_period": 14,
+    "leakage_safeguard": "Calculated using previous close and current bar range."
+  },
+  {
+    "name": "volume_change",
+    "category": "Volume",
+    "description": "1-day percentage change in traded volume.",
+    "formula": "(Volume_t - Volume_{t-1}) / Volume_{t-1}",
+    "warmup_period": 1,
+    "leakage_safeguard": "Backward-looking volume change."
+  },
+  {
+    "name": "volume_SMA_20",
+    "category": "Volume",
+    "description": "20-day Simple Moving Average of traded volume.",
+    "formula": "mean(Volume, window=20, center=False)",
+    "warmup_period": 20,
+    "leakage_safeguard": "Uncentered historical volume average."
+  },
+  {
+    "name": "volume_std_20",
+    "category": "Volume",
+    "description": "20-day standard deviation of traded volume.",
+    "formula": "std(Volume, window=20, center=False)",
+    "warmup_period": 20,
+    "leakage_safeguard": "Uncentered volume dispersion."
+  },
+  {
+    "name": "benchmark_nifty_return",
+    "category": "Market Context",
+    "description": "Daily return of NIFTY 50 (^NSEI) on aligned trading date.",
+    "formula": "(NIFTY_t - NIFTY_{t-1}) / NIFTY_{t-1}",
+    "warmup_period": 1,
+    "leakage_safeguard": "Date-aligned return of broad market index at time t."
+  },
+  {
+    "name": "benchmark_sensex_return",
+    "category": "Market Context",
+    "description": "Daily return of BSE SENSEX (^BSESN) on aligned trading date.",
+    "formula": "(SENSEX_t - SENSEX_{t-1}) / SENSEX_{t-1}",
+    "warmup_period": 1,
+    "leakage_safeguard": "Date-aligned return of SENSEX index at time t."
+  },
+  {
+    "name": "benchmark_vix_change",
+    "category": "Market Context",
+    "description": "Daily absolute change in India VIX (^INDIAVIX).",
+    "formula": "VIX_t - VIX_{t-1}",
+    "warmup_period": 1,
+    "leakage_safeguard": "Date-aligned change in implied volatility index."
+  }
+]

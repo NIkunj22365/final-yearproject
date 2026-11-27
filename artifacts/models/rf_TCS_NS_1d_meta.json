@@ -1,0 +1,58 @@
+{
+  "model_name": "RandomForest",
+  "ticker": "TCS.NS",
+  "horizon": 1,
+  "target_col": "target_price_1d",
+  "train_start_date": "2017-09-04",
+  "train_end_date": "2023-11-09",
+  "feature_names": [
+    "return_1d",
+    "return_2d",
+    "return_5d",
+    "return_10d",
+    "return_20d",
+    "return_lag_1",
+    "return_lag_2",
+    "return_lag_5",
+    "return_lag_10",
+    "return_lag_20",
+    "rolling_std_5",
+    "rolling_std_20",
+    "SMA_20",
+    "SMA_50",
+    "SMA_200",
+    "EMA_12",
+    "EMA_20",
+    "EMA_26",
+    "EMA_50",
+    "RSI_14",
+    "MACD_line",
+    "MACD_signal",
+    "MACD_hist",
+    "BB_upper_20",
+    "BB_middle_20",
+    "BB_lower_20",
+    "BB_bandwidth_20",
+    "ATR_14",
+    "volume_change",
+    "volume_SMA_20",
+    "volume_std_20",
+    "benchmark_nifty_return",
+    "benchmark_sensex_return",
+    "benchmark_vix_change"
+  ],
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": 8,
+    "random_state": 42
+  },
+  "training_timestamp": "2026-11-17T23:50:39.187330+00:00",
+  "software_versions": {
+    "scikit-learn": "1.9.1"
+  },
+  "artifact_path": "artifacts/models/rf_TCS_NS_1d.joblib",
+  "scaler_path": "artifacts/scalers/scaler_rf_TCS_NS_1d.joblib",
+  "train_metrics": {
+    "in_sample_mae": 14.63183513334568
+  }
+}

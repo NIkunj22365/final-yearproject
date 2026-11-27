@@ -1,0 +1,28 @@
+{
+  "model_name": "ARIMA",
+  "ticker": "TCS.NS",
+  "horizon": 5,
+  "target_col": "target_price_5d",
+  "train_start_date": "2016-11-16",
+  "train_end_date": "2023-11-06",
+  "feature_names": [
+    "Adj_Close_univariate"
+  ],
+  "hyperparameters": {
+    "order": [
+      0,
+      1,
+      1
+    ],
+    "aic": 16859.898213125343
+  },
+  "training_timestamp": "2026-11-17T23:50:39.785967+00:00",
+  "software_versions": {
+    "statsmodels": "0.15.0"
+  },
+  "artifact_path": "artifacts/models/arima_TCS_NS_5d.joblib",
+  "scaler_path": null,
+  "train_metrics": {
+    "in_sample_mae": 22.742154613633097
+  }
+}

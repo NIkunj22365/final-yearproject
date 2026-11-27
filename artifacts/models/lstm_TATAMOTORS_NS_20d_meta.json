@@ -1,0 +1,62 @@
+{
+  "model_name": "LSTM",
+  "ticker": "TATAMOTORS.NS",
+  "horizon": 20,
+  "target_col": "target_price_20d",
+  "train_start_date": "2017-09-06",
+  "train_end_date": "2023-10-26",
+  "feature_names": [
+    "return_1d",
+    "return_2d",
+    "return_5d",
+    "return_10d",
+    "return_20d",
+    "return_lag_1",
+    "return_lag_2",
+    "return_lag_5",
+    "return_lag_10",
+    "return_lag_20",
+    "rolling_std_5",
+    "rolling_std_20",
+    "SMA_20",
+    "SMA_50",
+    "SMA_200",
+    "EMA_12",
+    "EMA_20",
+    "EMA_26",
+    "EMA_50",
+    "RSI_14",
+    "MACD_line",
+    "MACD_signal",
+    "MACD_hist",
+    "BB_upper_20",
+    "BB_middle_20",
+    "BB_lower_20",
+    "BB_bandwidth_20",
+    "ATR_14",
+    "volume_change",
+    "volume_SMA_20",
+    "volume_std_20",
+    "benchmark_nifty_return",
+    "benchmark_sensex_return",
+    "benchmark_vix_change"
+  ],
+  "hyperparameters": {
+    "lookback": 20,
+    "units": 32,
+    "dropout": 0.2,
+    "learning_rate": 0.001,
+    "epochs": 12,
+    "batch_size": 32,
+    "actual_epochs": 12
+  },
+  "training_timestamp": "2026-11-27T20:41:39.634880+00:00",
+  "software_versions": {
+    "tensorflow": "2.22.0-rc1"
+  },
+  "artifact_path": "artifacts/models/lstm_TATAMOTORS_NS_20d.keras",
+  "scaler_path": "artifacts/scalers/scaler_feat_lstm_TATAMOTORS_NS_20d.joblib",
+  "train_metrics": {
+    "in_sample_mae": 24.733661651611328
+  }
+}

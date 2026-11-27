@@ -1,0 +1,4455 @@
+{
+  "updated_at": "2026-11-27T20:41:51.691455+00:00",
+  "models": {
+    "RELIANCE.NS": {
+      "1d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/arima_RELIANCE_NS_1d.joblib",
+          "order": [
+            1,
+            1,
+            0
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "RELIANCE.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2016-11-16",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                1,
+                1,
+                0
+              ],
+              "aic": 13959.165314815149
+            },
+            "training_timestamp": "2026-11-17T23:50:36.368908+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "artifacts/models/arima_RELIANCE_NS_1d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 9.49687386949545
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/rf_RELIANCE_NS_1d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "RELIANCE.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:36.599649+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "artifacts/models/rf_RELIANCE_NS_1d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_rf_RELIANCE_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 6.447566405860665
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/xgb_RELIANCE_NS_1d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "RELIANCE.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:36.734211+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "artifacts/models/xgb_RELIANCE_NS_1d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_xgb_RELIANCE_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 6.741707616070517
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/lstm_RELIANCE_NS_1d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "RELIANCE.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:56:09.105175+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/lstm_RELIANCE_NS_1d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_lstm_RELIANCE_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 24.51512908935547
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/gru_RELIANCE_NS_1d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "RELIANCE.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:56:13.051168+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/gru_RELIANCE_NS_1d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_gru_RELIANCE_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 22.412948608398438
+            }
+          }
+        }
+      },
+      "5d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/arima_RELIANCE_NS_5d.joblib",
+          "order": [
+            1,
+            1,
+            0
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "RELIANCE.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2016-11-16",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                1,
+                1,
+                0
+              ],
+              "aic": 13936.841447953944
+            },
+            "training_timestamp": "2026-11-17T23:50:37.266623+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "artifacts/models/arima_RELIANCE_NS_5d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 9.500900169902653
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/rf_RELIANCE_NS_5d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "RELIANCE.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:37.488932+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "artifacts/models/rf_RELIANCE_NS_5d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_rf_RELIANCE_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 8.948560742193528
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/xgb_RELIANCE_NS_5d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "RELIANCE.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:37.625476+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "artifacts/models/xgb_RELIANCE_NS_5d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_xgb_RELIANCE_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 9.82783127580504
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/lstm_RELIANCE_NS_5d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "RELIANCE.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 6
+            },
+            "training_timestamp": "2026-11-17T23:56:15.648382+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/lstm_RELIANCE_NS_5d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_lstm_RELIANCE_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 64.81105041503906
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/gru_RELIANCE_NS_5d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "RELIANCE.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 7
+            },
+            "training_timestamp": "2026-11-17T23:56:18.645829+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/gru_RELIANCE_NS_5d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_gru_RELIANCE_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 41.7208366394043
+            }
+          }
+        }
+      },
+      "20d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/arima_RELIANCE_NS_20d.joblib",
+          "order": [
+            1,
+            1,
+            0
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "RELIANCE.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2016-11-16",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                1,
+                1,
+                0
+              ],
+              "aic": 13848.799456513792
+            },
+            "training_timestamp": "2026-11-17T23:50:38.148673+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "artifacts/models/arima_RELIANCE_NS_20d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 9.489197620768817
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/rf_RELIANCE_NS_20d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "RELIANCE.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:38.360934+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "artifacts/models/rf_RELIANCE_NS_20d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_rf_RELIANCE_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 9.00847548901682
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/xgb_RELIANCE_NS_20d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "RELIANCE.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:38.474850+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "artifacts/models/xgb_RELIANCE_NS_20d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_xgb_RELIANCE_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 9.897827329610458
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/lstm_RELIANCE_NS_20d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "RELIANCE.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 6
+            },
+            "training_timestamp": "2026-11-17T23:56:21.379137+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/lstm_RELIANCE_NS_20d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_lstm_RELIANCE_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 70.30461120605469
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/gru_RELIANCE_NS_20d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "RELIANCE.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 8
+            },
+            "training_timestamp": "2026-11-17T23:56:24.811531+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/gru_RELIANCE_NS_20d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_gru_RELIANCE_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 52.01863098144531
+            }
+          }
+        }
+      }
+    },
+    "TCS.NS": {
+      "1d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/arima_TCS_NS_1d.joblib",
+          "order": [
+            0,
+            1,
+            1
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "TCS.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2016-11-16",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                0,
+                1,
+                1
+              ],
+              "aic": 16887.405248180155
+            },
+            "training_timestamp": "2026-11-17T23:50:38.956398+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "artifacts/models/arima_TCS_NS_1d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 22.73390444102807
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/rf_TCS_NS_1d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "TCS.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:39.187330+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "artifacts/models/rf_TCS_NS_1d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_rf_TCS_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 14.63183513334568
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/xgb_TCS_NS_1d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "TCS.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:39.323356+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "artifacts/models/xgb_TCS_NS_1d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_xgb_TCS_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 16.039232720269098
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/lstm_TCS_NS_1d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "TCS.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:56:28.438506+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/lstm_TCS_NS_1d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_lstm_TCS_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 52.200435638427734
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/gru_TCS_NS_1d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "TCS.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:56:32.392377+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/gru_TCS_NS_1d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_gru_TCS_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 66.03350830078125
+            }
+          }
+        }
+      },
+      "5d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/arima_TCS_NS_5d.joblib",
+          "order": [
+            0,
+            1,
+            1
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "TCS.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2016-11-16",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                0,
+                1,
+                1
+              ],
+              "aic": 16859.898213125343
+            },
+            "training_timestamp": "2026-11-17T23:50:39.785967+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "artifacts/models/arima_TCS_NS_5d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 22.742154613633097
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/rf_TCS_NS_5d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "TCS.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:40.013116+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "artifacts/models/rf_TCS_NS_5d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_rf_TCS_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 20.21302927881231
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/xgb_TCS_NS_5d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "TCS.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:40.130803+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "artifacts/models/xgb_TCS_NS_5d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_xgb_TCS_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 21.22387879177411
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/lstm_TCS_NS_5d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "TCS.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:56:36.072060+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/lstm_TCS_NS_5d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_lstm_TCS_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 67.63164520263672
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/gru_TCS_NS_5d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "TCS.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 10
+            },
+            "training_timestamp": "2026-11-17T23:56:39.781053+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/gru_TCS_NS_5d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_gru_TCS_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 100.87568664550781
+            }
+          }
+        }
+      },
+      "20d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/arima_TCS_NS_20d.joblib",
+          "order": [
+            0,
+            1,
+            1
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "TCS.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2016-11-16",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                0,
+                1,
+                1
+              ],
+              "aic": 16751.55002522832
+            },
+            "training_timestamp": "2026-11-17T23:50:40.534943+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "artifacts/models/arima_TCS_NS_20d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 22.715780691905042
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/rf_TCS_NS_20d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "TCS.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:40.768648+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "artifacts/models/rf_TCS_NS_20d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_rf_TCS_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 24.437107765141555
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/xgb_TCS_NS_20d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "TCS.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:40.904407+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "artifacts/models/xgb_TCS_NS_20d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_xgb_TCS_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 22.725129462169154
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/lstm_TCS_NS_20d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "TCS.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:56:43.416604+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/lstm_TCS_NS_20d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_lstm_TCS_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 86.9919204711914
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/gru_TCS_NS_20d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "TCS.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 6
+            },
+            "training_timestamp": "2026-11-17T23:56:46.606730+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/gru_TCS_NS_20d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_gru_TCS_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 175.32968139648438
+            }
+          }
+        }
+      }
+    },
+    "INFY.NS": {
+      "1d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/arima_INFY_NS_1d.joblib",
+          "order": [
+            1,
+            1,
+            1
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "INFY.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2016-11-16",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                1,
+                1,
+                1
+              ],
+              "aic": 14301.244942999943
+            },
+            "training_timestamp": "2026-11-17T23:50:41.529728+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "artifacts/models/arima_INFY_NS_1d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 10.27107165282462
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/rf_INFY_NS_1d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "INFY.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:41.762845+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "artifacts/models/rf_INFY_NS_1d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_rf_INFY_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 6.970678312721068
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/xgb_INFY_NS_1d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "INFY.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:41.894954+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "artifacts/models/xgb_INFY_NS_1d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_xgb_INFY_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 7.23316965539471
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/lstm_INFY_NS_1d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "INFY.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 6
+            },
+            "training_timestamp": "2026-11-17T23:56:49.280586+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/lstm_INFY_NS_1d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_lstm_INFY_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 84.39690399169922
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/gru_INFY_NS_1d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "INFY.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:56:53.503828+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/gru_INFY_NS_1d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_gru_INFY_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 27.78909683227539
+            }
+          }
+        }
+      },
+      "5d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/arima_INFY_NS_5d.joblib",
+          "order": [
+            1,
+            1,
+            1
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "INFY.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2016-11-16",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                1,
+                1,
+                1
+              ],
+              "aic": 14277.84176909504
+            },
+            "training_timestamp": "2026-11-17T23:50:42.510890+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "artifacts/models/arima_INFY_NS_5d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 10.27115610110813
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/rf_INFY_NS_5d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "INFY.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:42.740853+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "artifacts/models/rf_INFY_NS_5d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_rf_INFY_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 9.12849113213513
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/xgb_INFY_NS_5d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "INFY.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:42.992466+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "artifacts/models/xgb_INFY_NS_5d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_xgb_INFY_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 9.676803159182885
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/lstm_INFY_NS_5d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "INFY.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:56:57.218183+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/lstm_INFY_NS_5d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_lstm_INFY_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 31.393024444580078
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/gru_INFY_NS_5d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "INFY.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:57:01.274524+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/gru_INFY_NS_5d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_gru_INFY_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 36.02911376953125
+            }
+          }
+        }
+      },
+      "20d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/arima_INFY_NS_20d.joblib",
+          "order": [
+            1,
+            1,
+            1
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "INFY.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2016-11-16",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                1,
+                1,
+                1
+              ],
+              "aic": 14189.244689379026
+            },
+            "training_timestamp": "2026-11-17T23:50:43.616071+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "artifacts/models/arima_INFY_NS_20d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 10.25980135200839
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/rf_INFY_NS_20d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "INFY.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:43.842250+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "artifacts/models/rf_INFY_NS_20d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_rf_INFY_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 10.486965588227797
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/xgb_INFY_NS_20d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "INFY.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:43.984245+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "artifacts/models/xgb_INFY_NS_20d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_xgb_INFY_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 10.209882590261172
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/lstm_INFY_NS_20d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "INFY.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:57:06.244817+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/lstm_INFY_NS_20d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_lstm_INFY_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 46.38359069824219
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/gru_INFY_NS_20d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "INFY.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 6
+            },
+            "training_timestamp": "2026-11-17T23:57:09.300742+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/gru_INFY_NS_20d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_gru_INFY_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 129.95217895507812
+            }
+          }
+        }
+      }
+    },
+    "HDFCBANK.NS": {
+      "1d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/arima_HDFCBANK_NS_1d.joblib",
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2016-11-16",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                2,
+                1,
+                1
+              ],
+              "aic": 12348.978837831542
+            },
+            "training_timestamp": "2026-11-17T23:50:44.669386+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "artifacts/models/arima_HDFCBANK_NS_1d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 5.948626131074865
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/rf_HDFCBANK_NS_1d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:44.898994+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "artifacts/models/rf_HDFCBANK_NS_1d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_rf_HDFCBANK_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 3.858735278737226
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/xgb_HDFCBANK_NS_1d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:45.021242+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "artifacts/models/xgb_HDFCBANK_NS_1d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_xgb_HDFCBANK_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 3.9139128840826696
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/lstm_HDFCBANK_NS_1d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:57:13.018412+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/lstm_HDFCBANK_NS_1d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_lstm_HDFCBANK_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 13.596546173095703
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/gru_HDFCBANK_NS_1d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:57:16.987541+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/gru_HDFCBANK_NS_1d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_gru_HDFCBANK_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 11.167463302612305
+            }
+          }
+        }
+      },
+      "5d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/arima_HDFCBANK_NS_5d.joblib",
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2016-11-16",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                2,
+                1,
+                1
+              ],
+              "aic": 12330.209695696554
+            },
+            "training_timestamp": "2026-11-17T23:50:45.666018+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "artifacts/models/arima_HDFCBANK_NS_5d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 5.953960611469659
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/rf_HDFCBANK_NS_5d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:45.893926+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "artifacts/models/rf_HDFCBANK_NS_5d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_rf_HDFCBANK_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 5.4196140279426075
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/xgb_HDFCBANK_NS_5d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:46.014047+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "artifacts/models/xgb_HDFCBANK_NS_5d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_xgb_HDFCBANK_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 5.81337529690186
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/lstm_HDFCBANK_NS_5d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:57:20.618623+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/lstm_HDFCBANK_NS_5d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_lstm_HDFCBANK_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 16.006866455078125
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/gru_HDFCBANK_NS_5d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-11-06",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:57:24.660917+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/gru_HDFCBANK_NS_5d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_gru_HDFCBANK_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 15.875948905944824
+            }
+          }
+        }
+      },
+      "20d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/arima_HDFCBANK_NS_20d.joblib",
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2016-11-16",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                2,
+                1,
+                1
+              ],
+              "aic": 12256.317623388984
+            },
+            "training_timestamp": "2026-11-17T23:50:46.654218+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "artifacts/models/arima_HDFCBANK_NS_20d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 5.959757239684516
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/rf_HDFCBANK_NS_20d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:46.883085+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "artifacts/models/rf_HDFCBANK_NS_20d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_rf_HDFCBANK_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 5.206154025748356
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/xgb_HDFCBANK_NS_20d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-17T23:50:46.995717+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "artifacts/models/xgb_HDFCBANK_NS_20d.joblib",
+            "scaler_path": "artifacts/scalers/scaler_xgb_HDFCBANK_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 5.75283706785821
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/lstm_HDFCBANK_NS_20d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-17T23:57:28.517011+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/lstm_HDFCBANK_NS_20d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_lstm_HDFCBANK_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 21.709720611572266
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "artifacts/models/gru_HDFCBANK_NS_20d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "HDFCBANK.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-04",
+            "train_end_date": "2023-10-19",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 8
+            },
+            "training_timestamp": "2026-11-17T23:57:31.817792+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "artifacts/models/gru_HDFCBANK_NS_20d.keras",
+            "scaler_path": "artifacts/scalers/scaler_feat_gru_HDFCBANK_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 26.149099349975586
+            }
+          }
+        }
+      }
+    },
+    "TATAMOTORS.NS": {
+      "1d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\arima_TATAMOTORS_NS_1d.joblib",
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2016-11-20",
+            "train_end_date": "2023-11-15",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                2,
+                1,
+                1
+              ],
+              "aic": 12012.68656688492
+            },
+            "training_timestamp": "2026-11-27T20:40:06.487760+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\arima_TATAMOTORS_NS_1d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 5.579414129533848
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\rf_TATAMOTORS_NS_1d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-06",
+            "train_end_date": "2023-11-15",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-27T20:40:07.550220+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\rf_TATAMOTORS_NS_1d.joblib",
+            "scaler_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\scalers\\scaler_rf_TATAMOTORS_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 3.559328016622494
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\xgb_TATAMOTORS_NS_1d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-06",
+            "train_end_date": "2023-11-15",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-27T20:40:08.476362+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\xgb_TATAMOTORS_NS_1d.joblib",
+            "scaler_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\scalers\\scaler_xgb_TATAMOTORS_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 3.5395696105558367
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\lstm_TATAMOTORS_NS_1d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-06",
+            "train_end_date": "2023-11-15",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-27T20:40:45.791228+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\lstm_TATAMOTORS_NS_1d.keras",
+            "scaler_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\scalers\\scaler_feat_lstm_TATAMOTORS_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 13.314641952514648
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\gru_TATAMOTORS_NS_1d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 1,
+            "target_col": "target_price_1d",
+            "train_start_date": "2017-09-06",
+            "train_end_date": "2023-11-15",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-27T20:41:03.695436+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\gru_TATAMOTORS_NS_1d.keras",
+            "scaler_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\scalers\\scaler_feat_gru_TATAMOTORS_NS_1d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 11.390519142150879
+            }
+          }
+        }
+      },
+      "5d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\arima_TATAMOTORS_NS_5d.joblib",
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2016-11-20",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                2,
+                1,
+                1
+              ],
+              "aic": 11988.280820831627
+            },
+            "training_timestamp": "2026-11-27T20:40:09.994270+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\arima_TATAMOTORS_NS_5d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 5.572239432557293
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\rf_TATAMOTORS_NS_5d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-06",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-27T20:40:10.756470+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\rf_TATAMOTORS_NS_5d.joblib",
+            "scaler_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\scalers\\scaler_rf_TATAMOTORS_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 5.022011312481057
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\xgb_TATAMOTORS_NS_5d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-06",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-27T20:40:11.387811+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\xgb_TATAMOTORS_NS_5d.joblib",
+            "scaler_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\scalers\\scaler_xgb_TATAMOTORS_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 5.168292817020916
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\lstm_TATAMOTORS_NS_5d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-06",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-27T20:41:15.600328+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\lstm_TATAMOTORS_NS_5d.keras",
+            "scaler_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\scalers\\scaler_feat_lstm_TATAMOTORS_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 15.374606132507324
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\gru_TATAMOTORS_NS_5d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 5,
+            "target_col": "target_price_5d",
+            "train_start_date": "2017-09-06",
+            "train_end_date": "2023-11-09",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-27T20:41:27.687175+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\gru_TATAMOTORS_NS_5d.keras",
+            "scaler_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\scalers\\scaler_feat_gru_TATAMOTORS_NS_5d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 15.552928924560547
+            }
+          }
+        }
+      },
+      "20d": {
+        "ARIMA": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\arima_TATAMOTORS_NS_20d.joblib",
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "metadata": {
+            "model_name": "ARIMA",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2016-11-20",
+            "train_end_date": "2023-10-26",
+            "feature_names": [
+              "Adj_Close_univariate"
+            ],
+            "hyperparameters": {
+              "order": [
+                2,
+                1,
+                1
+              ],
+              "aic": 11922.403662490666
+            },
+            "training_timestamp": "2026-11-27T20:40:12.369370+00:00",
+            "software_versions": {
+              "statsmodels": "0.15.0"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\arima_TATAMOTORS_NS_20d.joblib",
+            "scaler_path": null,
+            "train_metrics": {
+              "in_sample_mae": 5.5782510966016865
+            }
+          }
+        },
+        "RandomForest": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\rf_TATAMOTORS_NS_20d.joblib",
+          "metadata": {
+            "model_name": "RandomForest",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-06",
+            "train_end_date": "2023-10-26",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 8,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-27T20:40:13.487651+00:00",
+            "software_versions": {
+              "scikit-learn": "1.9.1"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\rf_TATAMOTORS_NS_20d.joblib",
+            "scaler_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\scalers\\scaler_rf_TATAMOTORS_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 6.565041965175294
+            }
+          }
+        },
+        "XGBoost": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\xgb_TATAMOTORS_NS_20d.joblib",
+          "metadata": {
+            "model_name": "XGBoost",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-06",
+            "train_end_date": "2023-10-26",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "random_state": 42
+            },
+            "training_timestamp": "2026-11-27T20:40:14.191806+00:00",
+            "software_versions": {
+              "xgboost": "3.4.1"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\xgb_TATAMOTORS_NS_20d.joblib",
+            "scaler_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\scalers\\scaler_xgb_TATAMOTORS_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 5.890153477785615
+            }
+          }
+        },
+        "LSTM": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\lstm_TATAMOTORS_NS_20d.keras",
+          "metadata": {
+            "model_name": "LSTM",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-06",
+            "train_end_date": "2023-10-26",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-27T20:41:39.634880+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\lstm_TATAMOTORS_NS_20d.keras",
+            "scaler_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\scalers\\scaler_feat_lstm_TATAMOTORS_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 24.733661651611328
+            }
+          }
+        },
+        "GRU": {
+          "status": "SUCCESS",
+          "artifact": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\gru_TATAMOTORS_NS_20d.keras",
+          "metadata": {
+            "model_name": "GRU",
+            "ticker": "TATAMOTORS.NS",
+            "horizon": 20,
+            "target_col": "target_price_20d",
+            "train_start_date": "2017-09-06",
+            "train_end_date": "2023-10-26",
+            "feature_names": [
+              "return_1d",
+              "return_2d",
+              "return_5d",
+              "return_10d",
+              "return_20d",
+              "return_lag_1",
+              "return_lag_2",
+              "return_lag_5",
+              "return_lag_10",
+              "return_lag_20",
+              "rolling_std_5",
+              "rolling_std_20",
+              "SMA_20",
+              "SMA_50",
+              "SMA_200",
+              "EMA_12",
+              "EMA_20",
+              "EMA_26",
+              "EMA_50",
+              "RSI_14",
+              "MACD_line",
+              "MACD_signal",
+              "MACD_hist",
+              "BB_upper_20",
+              "BB_middle_20",
+              "BB_lower_20",
+              "BB_bandwidth_20",
+              "ATR_14",
+              "volume_change",
+              "volume_SMA_20",
+              "volume_std_20",
+              "benchmark_nifty_return",
+              "benchmark_sensex_return",
+              "benchmark_vix_change"
+            ],
+            "hyperparameters": {
+              "lookback": 20,
+              "units": 32,
+              "dropout": 0.2,
+              "learning_rate": 0.001,
+              "epochs": 12,
+              "batch_size": 32,
+              "actual_epochs": 12
+            },
+            "training_timestamp": "2026-11-27T20:41:51.653599+00:00",
+            "software_versions": {
+              "tensorflow": "2.22.0-rc1"
+            },
+            "artifact_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\models\\gru_TATAMOTORS_NS_20d.keras",
+            "scaler_path": "C:\\Users\\rdnjk\\Downloads\\Telegram Desktop\\Stock Prices Predictor\\Stock Prices Predictor\\Stock Price Prediction Using Time-Series Analysis and Machine Learning\\artifacts\\scalers\\scaler_feat_gru_TATAMOTORS_NS_20d.joblib",
+            "train_metrics": {
+              "in_sample_mae": 26.61128807067871
+            }
+          }
+        }
+      }
+    }
+  }
+}
